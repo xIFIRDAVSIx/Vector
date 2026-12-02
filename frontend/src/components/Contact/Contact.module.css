@@ -1,0 +1,103 @@
+.sec {
+  padding: clamp(4rem, 10vw, 8rem) 0
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem
+}
+
+.info {
+  list-style: none
+}
+
+.info li {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 0;
+  border-top: 1px solid var(--line)
+}
+
+.info small {
+  font: 600 .7rem var(--mono);
+  letter-spacing: .25em;
+  color: var(--gold);
+  text-transform: uppercase
+}
+
+.info a {
+  font: 400 1.6rem var(--display);
+  letter-spacing: .05em;
+  transition: color .2s
+}
+
+.info a:hover {
+  color: var(--orange)
+}
+
+.form {
+  display: grid;
+  gap: 1.1rem;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  padding: clamp(1.2rem, 3vw, 2.2rem)
+}
+
+.form label {
+  display: grid;
+  gap: .4rem;
+  font: 600 .72rem var(--mono);
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--gold)
+}
+
+.form input,
+.form textarea {
+  font: inherit;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--white);
+  background: rgba(0, 0, 0, .35);
+  border: 1px solid var(--line);
+  padding: .85rem 1rem;
+  outline: none;
+  transition: border-color .2s, box-shadow .2s
+}
+
+.form input:focus,
+.form textarea:focus {
+  border-color: var(--orange);
+  box-shadow: 0 0 0 3px rgba(255, 90, 8, .2)
+}
+
+.form button {
+  font: 700 .8rem var(--mono);
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  border: 0;
+  cursor: pointer;
+  padding: 1rem;
+  background: var(--grad);
+  color: var(--dark);
+  clip-path: polygon(14px 0, 100% 0, calc(100% - 14px) 100%, 0 100%);
+  transition: filter .25s, transform .25s
+}
+
+.form button:hover {
+  filter: brightness(1.15);
+  transform: translateY(-2px)
+}
+
+.ok {
+  color: var(--gold);
+  font-size: .9rem
+}
+
+@media(max-width:860px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 2rem
+  }
+}

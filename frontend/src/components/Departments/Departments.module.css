@@ -1,0 +1,86 @@
+.sec {
+  padding: clamp(4rem, 10vw, 8rem) 0
+}
+
+.rail {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line)
+}
+
+.cell {
+  background: var(--dark)
+}
+
+.card {
+  position: relative;
+  height: 100%;
+  min-height: 340px;
+  padding: 2rem 1.6rem;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: background .35s
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 0;
+  background: var(--grad);
+  opacity: .18;
+  transition: height .45s cubic-bezier(.2, .7, .2, 1)
+}
+
+.card:hover::before {
+  height: 100%
+}
+
+.idx {
+  font: 400 4.5rem/1 var(--display);
+  color: transparent;
+  -webkit-text-stroke: 1px var(--orange);
+  margin-bottom: auto;
+  position: relative
+}
+
+.card h3 {
+  font: 400 1.8rem/1 var(--display);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  position: relative;
+  margin-top: 2rem
+}
+
+.card p {
+  color: rgba(255, 250, 240, .7);
+  margin: .8rem 0 1.2rem;
+  position: relative
+}
+
+.card small {
+  font: 600 .68rem var(--mono);
+  letter-spacing: .12em;
+  color: var(--gold);
+  text-transform: uppercase;
+  position: relative
+}
+
+@media(max-width:1000px) {
+  .rail {
+    grid-template-columns: 1fr 1fr
+  }
+}
+
+@media(max-width:560px) {
+  .rail {
+    grid-template-columns: 1fr
+  }
+
+  .card {
+    min-height: 240px
+  }
+}

@@ -1,0 +1,47 @@
+.sec {
+  padding: clamp(5rem, 12vw, 10rem) 0
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 4rem;
+  align-items: start
+}
+
+.list {
+  list-style: none;
+  border-top: 1px solid var(--line)
+}
+
+.list li>div {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.4rem;
+  padding: 1.6rem 0;
+  border-bottom: 1px solid var(--line)
+}
+
+.n {
+  font: 600 .8rem var(--mono);
+  color: var(--orange);
+  padding-top: .4rem
+}
+
+.list h3 {
+  font: 400 1.7rem var(--display);
+  letter-spacing: .05em;
+  text-transform: uppercase
+}
+
+.list p {
+  color: rgba(255, 250, 240, .7);
+  margin-top: .3rem
+}
+
+@media(max-width:860px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 1rem
+  }
+}

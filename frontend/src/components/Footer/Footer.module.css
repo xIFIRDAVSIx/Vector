@@ -1,0 +1,47 @@
+.f {
+  border-top: 1px solid var(--line);
+  padding: 3rem 0 2rem;
+  overflow: hidden
+}
+
+.word {
+  font: 400 clamp(4rem, 22vw, 20rem)/.8 var(--display);
+  letter-spacing: .03em;
+  text-align: center;
+  background: linear-gradient(180deg, rgba(255, 178, 27, .5), rgba(165, 30, 8, .05));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  user-select: none
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin: 2rem 0 1.5rem;
+  font: 600 .72rem var(--mono);
+  letter-spacing: .2em;
+  text-transform: uppercase
+}
+
+.row nav {
+  display: flex;
+  gap: 1.2rem;
+  flex-wrap: wrap
+}
+
+.row a {
+  color: rgba(255, 250, 240, .7);
+  transition: color .2s
+}
+
+.row a:hover {
+  color: var(--orange)
+}
+
+.f small {
+  color: rgba(255, 250, 240, .45);
+  font: .72rem var(--mono)
+}
