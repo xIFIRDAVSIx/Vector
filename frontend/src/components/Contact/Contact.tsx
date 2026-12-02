@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
+import { useLocale, useTranslations } from "next-intl";
 import emailjs from "@emailjs/browser";
 import Reveal from "../Reveal/Reveal";
 import s from "./Contact.module.css";
@@ -9,10 +10,11 @@ export default function Contact() {
   const [sent, setSent] = useState(false);
   const [sending, setSending] = useState(false);
   const [error, setError] = useState(false);
+  const locale = useLocale();
+  const t = useTranslations("Contact");
 
   const submit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-
     const form = e.currentTarget;
 
     setSending(true);
@@ -20,6 +22,7 @@ export default function Contact() {
     setError(false);
 
     const f = new FormData(form);
+    const dateLocale = locale === "uz" ? "uz-UZ" : locale === "en" ? "en-US" : "ru-RU";
 
     try {
       await emailjs.send(
@@ -29,7 +32,7 @@ export default function Contact() {
           name: String(f.get("name")),
           email: String(f.get("email")),
           message: String(f.get("msg")),
-          time: new Date().toLocaleString("ru-RU"),
+          time: new Date().toLocaleString(dateLocale),
         },
         {
           publicKey: "eoXTWXxH_RH-bozIM",
@@ -50,27 +53,27 @@ export default function Contact() {
     <section id="contact" className={s.sec}>
       <div className={`wrap ${s.grid}`}>
         <Reveal>
-          <p className="eyebrow">/ 06 — Contact</p>
+          <p className="eyebrow">{t("eyebrow")}</p>
 
           <h2 className="h2">
-            Свяжитесь <em>с нами</em>
+            {t("titleFirst")} <em>{t("titleSecond")}</em>
           </h2>
 
           <ul className={s.info}>
             <li>
-              <small>Email</small>
+              <small>{t("email")}</small>
               <a href="mailto:zarifboevfirdavs@gmail.com">zarifboevfirdavs@gmail.com</a>
             </li>
 
             <li>
-              <small>Telegram</small>
+              <small>{t("telegram")}</small>
               <a href="https://t.me/vector_robotics_tstu" target="_blank" rel="noreferrer">
                 @vector_robotics_tstu
               </a>
             </li>
 
             <li>
-              <small>Instagram</small>
+              <small>{t("instagram")}</small>
               <a href="https://instagram.com/vector_robotics_tstu" target="_blank" rel="noreferrer">
                 @vector_robotics_tstu
               </a>
@@ -81,31 +84,31 @@ export default function Contact() {
         <Reveal delay={120}>
           <form className={s.form} onSubmit={submit}>
             <label>
-              Имя
+              {t("name")}
               <input name="name" required autoComplete="name" />
             </label>
 
             <label>
-              Email
+              {t("email")}
               <input name="email" type="email" required autoComplete="email" />
             </label>
 
             <label>
-              Сообщение
+              {t("message")}
               <textarea name="msg" rows={5} required />
             </label>
 
             <button type="submit" disabled={sending}>
-              {sending ? "Отправка..." : "Отправить"}
+              {sending ? t("sending") : t("send")}
             </button>
 
             {sent && (
               <p className={s.ok} role="status">
-                Сообщение успешно отправлено!
+                {t("sent")}
               </p>
             )}
 
-            {error && <p role="alert">Ошибка отправки. Попробуйте ещё раз.</p>}
+            {error && <p role="alert">{t("error")}</p>}
           </form>
         </Reveal>
       </div>

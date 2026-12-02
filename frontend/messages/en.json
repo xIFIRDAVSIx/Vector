@@ -1,0 +1,129 @@
+{
+  "Header": {
+    "about": "About",
+    "departments": "Departments",
+    "projects": "Projects",
+    "achievements": "Achievements",
+    "team": "Team",
+    "contact": "Contact",
+    "language": "Site language",
+    "menu": "Open menu",
+    "navigation": "Navigation"
+  },
+  "Hero": {
+    "kicker": "TSTU × VECTOR / Robotics Team",
+    "tag": "ROBOTICS TEAM",
+    "slogan": "ENGINEERING THE FUTURE",
+    "description": "We design, build and program robots — from the first sketch to competition day. Mechanics, electronics and code come together in one team.",
+    "aboutButton": "About",
+    "projectsButton": "Projects"
+  },
+  "About": {
+    "eyebrow": "/ 01 — About",
+    "titleFirst": "Engineering",
+    "titleSecond": "without compromise",
+    "items": {
+      "who": {
+        "title": "Who we are",
+        "description": "A TSTU student team united by an interest in robotics and engineering."
+      },
+      "work": {
+        "title": "What we do",
+        "description": "We design mechanical systems, develop electronics and write software for robots."
+      },
+      "goals": {
+        "title": "Our goals",
+        "description": "To compete, conduct research and help shape the next generation of engineers."
+      },
+      "approach": {
+        "title": "Approach and vision",
+        "description": "Prototype before presentation: we test ideas quickly, learn from mistakes and build the technologies of tomorrow."
+      }
+    }
+  },
+  "Departments": {
+    "eyebrow": "/ 02 — Departments",
+    "titleFirst": "Four",
+    "titleSecond": "departments",
+    "items": {
+      "mechanical": {
+        "title": "Mechanical engineering",
+        "description": "Structures, drives, chassis and manipulators.",
+        "keywords": "CAD · Kinematics · Manufacturing"
+      },
+      "electronics": {
+        "title": "Electronics",
+        "description": "Circuits, printed circuit boards, power systems and sensors.",
+        "keywords": "PCB · Sensors · Power"
+      },
+      "programming": {
+        "title": "Programming",
+        "description": "Control systems, navigation and computer vision.",
+        "keywords": "Firmware · Control · Vision"
+      },
+      "design": {
+        "title": "Design and prototyping",
+        "description": "Rapid prototypes, 3D printing and visual identity.",
+        "keywords": "3D Printing · Prototyping · Branding"
+      }
+    }
+  },
+  "Projects": {
+    "eyebrow": "/ 03 — Projects",
+    "titleFirst": "Our",
+    "titleSecond": "projects",
+    "imageSoon": "Photo · coming soon",
+    "projectLabel": "Project {number}",
+    "items": {
+      "one": {
+        "title": "Project name",
+        "description": "A description will appear here once the team has prepared the materials."
+      },
+      "two": {
+        "title": "Project name",
+        "description": "Space for a description, photos and technical details."
+      },
+      "three": {
+        "title": "Project name",
+        "description": "Space for a description, photos and technical details."
+      }
+    }
+  },
+  "Achievements": {
+    "eyebrow": "/ 04 — Achievements",
+    "titleFirst": "The team's",
+    "titleSecond": "journey",
+    "yearSoon": "Year — coming soon",
+    "placeholderTitle": "Competition or achievement",
+    "placeholderDescription": "Real results, awards and VECTOR competitions will appear here once confirmed by the team."
+  },
+  "Team": {
+    "eyebrow": "/ 05 — Team",
+    "titleFirst": "The people",
+    "titleSecond": "of VECTOR",
+    "roles": {
+      "lead": "Team Lead",
+      "engineer": "Engineer",
+      "programming": "Programming"
+    }
+  },
+  "Contact": {
+    "eyebrow": "/ 06 — Contact",
+    "titleFirst": "Get in",
+    "titleSecond": "touch",
+    "email": "Email",
+    "telegram": "Telegram",
+    "instagram": "Instagram",
+    "name": "Name",
+    "message": "Message",
+    "send": "Send message",
+    "sending": "Sending...",
+    "sent": "Your message was sent successfully!",
+    "error": "Something went wrong. Please try again."
+  },
+  "Footer": {
+    "teamLine": "TSTU × VECTOR Robotics Team",
+    "copyright": "© {year} VECTOR. Engineering the future.",
+    "socialMedia": "Social media"
+  }
+}

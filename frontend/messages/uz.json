@@ -1,0 +1,129 @@
+{
+  "Header": {
+    "about": "Jamoa haqida",
+    "departments": "Yo‘nalishlar",
+    "projects": "Loyihalar",
+    "achievements": "Yutuqlar",
+    "team": "Jamoa",
+    "contact": "Aloqa",
+    "language": "Sayt tili",
+    "menu": "Menyuni ochish",
+    "navigation": "Navigatsiya"
+  },
+  "Hero": {
+    "kicker": "TSTU × VECTOR / Robototexnika jamoasi",
+    "tag": "ROBOTOTEXNIKA JAMOASI",
+    "slogan": "KELAJAK MUHANDISLIGI",
+    "description": "Biz robotlarni ilk chizmadan musobaqagacha loyihalaymiz, yig‘amiz va dasturlaymiz. Mexanika, elektronika va dasturlash bir jamoada birlashadi.",
+    "aboutButton": "Jamoa haqida",
+    "projectsButton": "Loyihalar"
+  },
+  "About": {
+    "eyebrow": "/ 01 — Jamoa haqida",
+    "titleFirst": "Murosasiz",
+    "titleSecond": "muhandislik",
+    "items": {
+      "who": {
+        "title": "Biz kimmiz",
+        "description": "Robototexnika va muhandislikka qiziqish birlashtirgan TSTU talabalari jamoasimiz."
+      },
+      "work": {
+        "title": "Nima bilan shug‘ullanamiz",
+        "description": "Mexanik konstruksiyalarni loyihalaymiz, elektron tizimlarni ishlab chiqamiz va robotlar uchun dastur yozamiz."
+      },
+      "goals": {
+        "title": "Maqsadlarimiz",
+        "description": "Musobaqalarda qatnashish, tadqiqotlar olib borish va yangi avlod muhandislarini yetishtirish."
+      },
+      "approach": {
+        "title": "Yondashuv va qarashlar",
+        "description": "Taqdimotdan oldin prototip: g‘oyalarni tez sinaymiz, xatolardan o‘rganamiz va kelajak texnologiyalarini yaratamiz."
+      }
+    }
+  },
+  "Departments": {
+    "eyebrow": "/ 02 — Yo‘nalishlar",
+    "titleFirst": "To‘rtta",
+    "titleSecond": "yo‘nalish",
+    "items": {
+      "mechanical": {
+        "title": "Mexanika muhandisligi",
+        "description": "Konstruksiyalar, yuritmalar, shassilar va manipulyatorlar.",
+        "keywords": "CAD · Kinematika · Ishlab chiqarish"
+      },
+      "electronics": {
+        "title": "Elektronika",
+        "description": "Elektr sxemalari, bosma platalar, quvvat tizimlari va sensorlar.",
+        "keywords": "Platalar · Sensorlar · Quvvat"
+      },
+      "programming": {
+        "title": "Dasturlash",
+        "description": "Boshqaruv tizimlari, navigatsiya va kompyuter ko‘rishi.",
+        "keywords": "Firmware · Boshqaruv · Vision"
+      },
+      "design": {
+        "title": "Dizayn va prototiplash",
+        "description": "Tezkor prototiplar, 3D bosib chiqarish va vizual identifikatsiya.",
+        "keywords": "3D bosma · Prototip · Brending"
+      }
+    }
+  },
+  "Projects": {
+    "eyebrow": "/ 03 — Loyihalar",
+    "titleFirst": "Bizning",
+    "titleSecond": "loyihalarimiz",
+    "imageSoon": "Foto · tez orada",
+    "projectLabel": "Loyiha {number}",
+    "items": {
+      "one": {
+        "title": "Loyiha nomi",
+        "description": "Jamoa materiallarni tayyorlagach, loyiha tavsifi shu yerda paydo bo‘ladi."
+      },
+      "two": {
+        "title": "Loyiha nomi",
+        "description": "Tavsif, fotosuratlar va texnik ma’lumotlar uchun joy."
+      },
+      "three": {
+        "title": "Loyiha nomi",
+        "description": "Tavsif, fotosuratlar va texnik ma’lumotlar uchun joy."
+      }
+    }
+  },
+  "Achievements": {
+    "eyebrow": "/ 04 — Yutuqlar",
+    "titleFirst": "Jamoa",
+    "titleSecond": "yo‘li",
+    "yearSoon": "Yil — tez orada",
+    "placeholderTitle": "Musobaqa yoki yutuq",
+    "placeholderDescription": "Jamoa tasdiqlaganidan so‘ng bu yerda VECTOR natijalari, mukofotlari va musobaqalari ko‘rsatiladi."
+  },
+  "Team": {
+    "eyebrow": "/ 05 — Jamoa",
+    "titleFirst": "VECTOR",
+    "titleSecond": "a’zolari",
+    "roles": {
+      "lead": "Jamoa yetakchisi",
+      "engineer": "Muhandis",
+      "programming": "Dasturlash"
+    }
+  },
+  "Contact": {
+    "eyebrow": "/ 06 — Aloqa",
+    "titleFirst": "Biz bilan",
+    "titleSecond": "bog‘laning",
+    "email": "Email",
+    "telegram": "Telegram",
+    "instagram": "Instagram",
+    "name": "Ism",
+    "message": "Xabar",
+    "send": "Xabar yuborish",
+    "sending": "Yuborilmoqda...",
+    "sent": "Xabaringiz muvaffaqiyatli yuborildi!",
+    "error": "Yuborishda xatolik. Qayta urinib ko‘ring."
+  },
+  "Footer": {
+    "teamLine": "TSTU × VECTOR robototexnika jamoasi",
+    "copyright": "© {year} VECTOR. Kelajak muhandisligi.",
+    "socialMedia": "Ijtimoiy tarmoqlar"
+  }
+}

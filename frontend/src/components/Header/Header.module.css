@@ -5,20 +5,64 @@
   right: 0;
   z-index: 50;
   transition: background .3s, backdrop-filter .3s, border-color .3s;
-  border-bottom: 1px solid transparent
+  border-bottom: 1px solid transparent;
 }
 
 .sc {
   background: rgba(16, 8, 4, .82);
   backdrop-filter: blur(14px);
-  border-color: var(--line)
+  border-color: var(--line);
+}
+
+/* Separate thin language strip */
+.languageBar {
+  height: 28px;
+  background: rgba(8, 6, 5, .82);
+  border-bottom: 1px solid var(--line);
+}
+
+.languageBarInner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.languages {
+  display: flex;
+  align-items: center;
+  gap: .35rem;
+}
+
+.languages a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 30px;
+  padding: .12rem .3rem;
+  color: rgba(255, 250, 240, .48);
+  border: 1px solid transparent;
+  font: 700 .62rem var(--mono);
+  letter-spacing: .1em;
+  line-height: 1.2;
+  transition: color .2s, border-color .2s, background .2s;
+}
+
+.languages a:hover,
+.languages .languageActive {
+  color: var(--gold);
+  border-color: var(--line);
+}
+
+.languages .languageActive {
+  background: rgba(255, 178, 27, .08);
 }
 
 .in {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 68px
+  height: 68px;
 }
 
 .brand {
@@ -26,13 +70,29 @@
   align-items: center;
   gap: .6rem;
   font: 400 1.6rem var(--display);
-  letter-spacing: .12em
+  letter-spacing: .12em;
+  flex-shrink: 0;
+}
+
+.brand img {
+  display: block;
+  max-width: 230px;
+  height: auto;
 }
 
 .nav {
   display: flex;
   align-items: center;
-  gap: 1.8rem
+  gap: 1.8rem;
+}
+
+/* Keeps the old navigation width after moving languages to the top strip. */
+.nav::after {
+  content: "";
+  display: block;
+  flex: 0 0 104px;
+  height: 1px;
+  pointer-events: none;
 }
 
 .nav a {
@@ -42,7 +102,7 @@
   position: relative;
   padding: .3rem 0;
   color: rgba(255, 250, 240, .75);
-  transition: color .2s
+  transition: color .2s;
 }
 
 .nav a::after {
@@ -55,15 +115,15 @@
   background: var(--grad);
   transform: scaleX(0);
   transform-origin: left;
-  transition: transform .3s
+  transition: transform .3s;
 }
 
 .nav a:hover {
-  color: var(--white)
+  color: var(--white);
 }
 
 .nav a:hover::after {
-  transform: scaleX(1)
+  transform: scaleX(1);
 }
 
 .nav .cta {
@@ -71,11 +131,12 @@
   color: var(--dark);
   padding: .6rem 1.1rem;
   clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
-  font-weight: 700
+  font-weight: 700;
+  flex-shrink: 0;
 }
 
 .nav .cta::after {
-  display: none
+  display: none;
 }
 
 .burger {
@@ -85,7 +146,7 @@
   width: 44px;
   height: 44px;
   position: relative;
-  cursor: pointer
+  cursor: pointer;
 }
 
 .burger i {
@@ -94,25 +155,26 @@
   right: 10px;
   height: 2px;
   background: var(--gold);
-  transition: transform .3s
+  transition: transform .3s;
 }
 
 .burger i:first-child {
-  top: 18px
+  top: 18px;
 }
 
 .burger i:last-child {
-  top: 26px
+  top: 26px;
 }
 
-@media(max-width:860px) {
+@media (max-width: 860px) {
   .burger {
-    display: block
+    display: block;
+    flex-shrink: 0;
   }
 
   .nav {
     position: fixed;
-    inset: 68px 0 auto 0;
+    inset: 96px 0 auto 0;
     flex-direction: column;
     align-items: stretch;
     gap: 0;
@@ -120,31 +182,53 @@
     padding: 1rem 4vw 2rem;
     border-bottom: 1px solid var(--line);
     transform: translateY(-130%);
-    transition: transform .4s cubic-bezier(.2, .7, .2, 1)
+    transition: transform .4s cubic-bezier(.2, .7, .2, 1);
+  }
+
+  .nav::after {
+    display: none;
   }
 
   .nav.open {
-    transform: none
+    transform: none;
   }
 
   .nav a {
     padding: 1rem 0;
     font-size: .9rem;
-    border-bottom: 1px solid var(--line)
+    border-bottom: 1px solid var(--line);
   }
 
   .nav .cta {
     margin-top: 1rem;
     text-align: center;
-    clip-path: none
+    clip-path: none;
   }
 
-  .open~.burger i:first-child,
-  .burger[aria-expanded=true] i:first-child {
-    transform: translateY(4px) rotate(45deg)
+  .burger[aria-expanded="true"] i:first-child {
+    transform: translateY(4px) rotate(45deg);
   }
 
-  .burger[aria-expanded=true] i:last-child {
-    transform: translateY(-4px) rotate(-45deg)
+  .burger[aria-expanded="true"] i:last-child {
+    transform: translateY(-4px) rotate(-45deg);
+  }
+}
+
+@media (max-width: 420px) {
+  .in {
+    height: 64px;
+  }
+
+  .brand img {
+    width: 145px;
+  }
+
+  .nav {
+    top: 92px;
+  }
+
+  .languages a {
+    min-width: 28px;
+    padding-inline: .2rem;
   }
 }

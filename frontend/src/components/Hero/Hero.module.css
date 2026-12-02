@@ -158,3 +158,65 @@
     padding-inline: 1rem
   }
 }
+
+
+
+.socials {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: 20px;
+}
+
+.socials a {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffb21b;
+  border: 1px solid rgba(255, 178, 27, 0.4);
+  transition: all 0.3s ease;
+}
+
+.socials svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.socials a:hover {
+  background: #ffb21b;
+  color: #080605;
+  border-color: #ffb21b;
+  transform: translateY(-3px);
+}
+
+
+@media (max-width: 600px) {
+  .btns {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .socials {
+    flex-basis: 100%;
+    margin-left: 0;
+    margin-top: 6px;
+    gap: 10px;
+  }
+
+  .socials a {
+    width: 38px;
+    height: 38px;
+  }
+
+  .socials svg {
+    width: 18px;
+    height: 18px;
+  }
+}

@@ -1,47 +1,131 @@
 .f {
   border-top: 1px solid var(--line);
   padding: 3rem 0 2rem;
-  overflow: hidden
+  overflow: hidden;
 }
 
 .word {
-  font: 400 clamp(4rem, 22vw, 20rem)/.8 var(--display);
+  margin: 0;
+  font: 400 clamp(4rem, 22vw, 20rem) / .8 var(--display);
   letter-spacing: .03em;
   text-align: center;
   background: linear-gradient(180deg, rgba(255, 178, 27, .5), rgba(165, 30, 8, .05));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  user-select: none
+  user-select: none;
 }
 
 .row {
   display: flex;
+  align-items: center;
   justify-content: space-between;
   gap: 1.5rem;
   flex-wrap: wrap;
   margin: 2rem 0 1.5rem;
   font: 600 .72rem var(--mono);
   letter-spacing: .2em;
-  text-transform: uppercase
+  text-transform: uppercase;
+}
+
+.row > p {
+  margin: 0;
 }
 
 .row nav {
   display: flex;
+  align-items: center;
   gap: 1.2rem;
-  flex-wrap: wrap
+  flex-wrap: wrap;
 }
 
 .row a {
   color: rgba(255, 250, 240, .7);
-  transition: color .2s
+  transition: color .2s, border-color .2s, background .2s, transform .2s;
 }
 
 .row a:hover {
-  color: var(--orange)
+  color: var(--orange);
 }
 
+.socials a {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+}
+
+.socials a:hover {
+  border-color: var(--orange);
+  transform: translateY(-2px);
+}
+
+.socials svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+
 .f small {
+  display: block;
   color: rgba(255, 250, 240, .45);
-  font: .72rem var(--mono)
+  font: .72rem var(--mono);
+}
+
+@media (max-width: 600px) {
+  .f {
+    padding: 2.25rem 0 1.5rem;
+  }
+
+  .word {
+    font-size: clamp(3.5rem, 18vw, 5.25rem);
+    line-height: .9;
+    letter-spacing: .02em;
+  }
+
+  .row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-content: stretch;
+    align-items: start;
+    gap: 1.25rem;
+    margin: 1.6rem 0 1.25rem;
+    font-size: .65rem;
+    letter-spacing: .13em;
+  }
+
+  .row > p {
+    line-height: 1.6;
+  }
+
+  .row nav.links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .9rem 1rem;
+  }
+
+  .links a {
+    width: fit-content;
+  }
+
+  .row nav.socials {
+    gap: .7rem;
+  }
+
+  .socials a {
+    width: 40px;
+    height: 40px;
+  }
+
+  .f small {
+    font-size: .62rem;
+    line-height: 1.7;
+    letter-spacing: .02em;
+  }
 }

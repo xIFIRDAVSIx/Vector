@@ -1,23 +1,27 @@
+import { useTranslations } from "next-intl";
 import Reveal from "../Reveal/Reveal";
 import s from "./Team.module.css";
 
-const members = [
-  { name: "Aziz", role: "Team Lead", photo: "/team/aziz.jpg"},
-  { name: "Ramzan", role: "Engineer" },
-  { name: "Ismail", role: "Programming" },
-  { name: "Behruz", role: "Programming" },
-  { name: "Amir", role: "Engineer" },
-  { name: "Firdavs", role: "Programming" },
+type Role = "lead" | "engineer" | "programming";
+const members: { name: string; role: Role; photo?: string }[] = [
+  { name: "Aziz", role: "lead", photo: "/team/aziz.jpg" },
+  { name: "Ramzan", role: "engineer" },
+  { name: "Ismail", role: "programming" },
+  { name: "Behruz", role: "programming" },
+  { name: "Amir", role: "engineer" },
+  { name: "Firdavs", role: "programming" },
 ];
 
 export default function Team() {
+  const t = useTranslations("Team");
+
   return (
     <section id="team" className={s.sec}>
       <div className="wrap">
         <Reveal>
-          <p className="eyebrow">/ 05 — Team</p>
+          <p className="eyebrow">{t("eyebrow")}</p>
           <h2 className="h2">
-            Люди <em>VECTOR</em>
+            {t("titleFirst")} <em>{t("titleSecond")}</em>
           </h2>
         </Reveal>
         <div className={s.grid}>
@@ -25,10 +29,10 @@ export default function Team() {
             <Reveal key={member.name} delay={i * 70}>
               <article className={s.card}>
                 <div className={s.ph}>
-                  <img src={member.photo} alt={member.name} />
+                  {member.photo ? <img src={member.photo} alt={member.name} /> : null}
                 </div>
                 <h3>{member.name}</h3>
-                <p>{member.role}</p>
+                <p>{t(`roles.${member.role}`)}</p>
               </article>
             </Reveal>
           ))}
