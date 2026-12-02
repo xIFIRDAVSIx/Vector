@@ -21,8 +21,8 @@ export default function Header() {
     <header className={`${s.h} ${scrolled ? s.sc : ""}`}>
       <div className={`wrap ${s.in}`}>
         <a href="#top" className={s.brand} onClick={() => setOpen(false)}>
-          <img src="/logo/logo.svg" alt="" width={34} height={34} />
-          <span>VECTOR</span>
+          <img src="/logo/logo.svg" alt="" width={230} height={70} />
+          {/* <span>VECTOR</span> */}
         </a>
         <nav className={`${s.nav} ${open ? s.open : ""}`}>
           {links.map(([id, t]) => (

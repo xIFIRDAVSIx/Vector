@@ -26,15 +26,19 @@
   place-items: center;
   background: linear-gradient(160deg, rgba(255, 90, 8, .2), rgba(165, 30, 8, .08));
   clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 0 100%);
-  margin-bottom: .9rem
+  margin-bottom: .9rem;
+
+
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
 }
 
-.ph svg {
-  width: 46%;
-  fill: none;
-  stroke: var(--gold);
-  stroke-width: 1.5;
-  opacity: .7
+.ph img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .card h3 {

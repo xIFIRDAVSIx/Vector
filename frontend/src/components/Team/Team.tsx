@@ -1,6 +1,15 @@
 import Reveal from "../Reveal/Reveal";
 import s from "./Team.module.css";
-const roles = ["Team Lead", "Mechanical", "Electronics", "Programming", "Design"];
+
+const members = [
+  { name: "Aziz", role: "Team Lead", photo: "/team/aziz.jpg"},
+  { name: "Ramzan", role: "Engineer" },
+  { name: "Ismail", role: "Programming" },
+  { name: "Behruz", role: "Programming" },
+  { name: "Amir", role: "Engineer" },
+  { name: "Firdavs", role: "Programming" },
+];
+
 export default function Team() {
   return (
     <section id="team" className={s.sec}>
@@ -12,17 +21,14 @@ export default function Team() {
           </h2>
         </Reveal>
         <div className={s.grid}>
-          {roles.map((r, i) => (
-            <Reveal key={r} delay={i * 70}>
+          {members.map((member, i) => (
+            <Reveal key={member.name} delay={i * 70}>
               <article className={s.card}>
                 <div className={s.ph}>
-                  <svg viewBox="0 0 64 64" aria-hidden>
-                    <circle cx="32" cy="24" r="11" />
-                    <path d="M10 58c2-14 12-20 22-20s20 6 22 20z" />
-                  </svg>
+                  <img src={member.photo} alt={member.name} />
                 </div>
-                <h3>Имя участника</h3>
-                <p>{r}</p>
+                <h3>{member.name}</h3>
+                <p>{member.role}</p>
               </article>
             </Reveal>
           ))}

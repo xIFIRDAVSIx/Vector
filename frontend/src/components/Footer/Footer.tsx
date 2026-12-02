@@ -17,10 +17,10 @@ export default function Footer() {
             ))}
           </nav>
           <nav>
-            <a href="https://t.me/" target="_blank" rel="noreferrer">
+            <a href="https://t.me/vector_robotics_tstu" target="_blank" rel="noreferrer">
               Telegram
             </a>
-            <a href="https://instagram.com/" target="_blank" rel="noreferrer">
+            <a href="https://instagram.com/vector_robotics_tstu" target="_blank" rel="noreferrer">
               Instagram
             </a>
           </nav>
