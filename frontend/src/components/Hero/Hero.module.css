@@ -133,29 +133,37 @@
   }
 }
 
-@media(max-width:760px) {
+@media (max-width: 760px) {
   .hero {
-    align-items: flex-end;
-    padding-bottom: 90px
+    align-items: flex-start;
+    padding-top: 120px;
+    padding-bottom: 70px;
   }
 
   .title {
-    font-size: 23vw
+    font-size: 21vw;
   }
 
   .row {
-    grid-template-columns: 1fr
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+
+  .kicker {
+    font-size: .65rem;
+    letter-spacing: .14em;
+    line-height: 1.5;
   }
 
   .slash {
     width: 50vw;
-    right: -25vw
+    right: -25vw;
   }
 
   .btns a {
     flex: 1;
     text-align: center;
-    padding-inline: 1rem
+    padding-inline: 1rem;
   }
 }
 
