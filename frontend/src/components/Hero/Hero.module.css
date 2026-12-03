@@ -133,7 +133,7 @@
   }
 }
 
-@media (max-width: 760px) {
+@media(max-width:760px) {
   .hero {
     align-items: flex-start;
     padding-top: 120px;
@@ -141,7 +141,7 @@
   }
 
   .title {
-    font-size: 21vw;
+    font-size: 23vw
   }
 
   .row {
@@ -157,13 +157,19 @@
 
   .slash {
     width: 50vw;
-    right: -25vw;
+    right: -25vw
   }
 
   .btns a {
     flex: 1;
     text-align: center;
-    padding-inline: 1rem;
+    padding-inline: 1rem
+  }
+
+  .brand img {
+    width: 145px;
+    max-width: 145px;
+    height: auto;
   }
 }
 

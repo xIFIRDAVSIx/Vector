@@ -5,8 +5,6 @@ import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import "../globals.css";
 
-import "@fontsource-variable/inter";
-
 const metadataByLocale = {
   ru: {
     title: "VECTOR — Робототехническая команда TSTU",
