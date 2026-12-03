@@ -83,14 +83,14 @@
 .nav {
   display: flex;
   align-items: center;
-  gap: 1.8rem;
+  gap: 1.5rem;
 }
 
 /* Keeps the old navigation width after moving languages to the top strip. */
 .nav::after {
   content: "";
   display: block;
-  flex: 0 0 104px;
+  /* flex: 0 0 104px; */
   height: 1px;
   pointer-events: none;
 }

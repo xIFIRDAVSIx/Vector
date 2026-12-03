@@ -9,7 +9,7 @@
   --grad: linear-gradient(120deg, var(--gold), var(--orange) 55%, var(--red));
   --display: Impact, "Arial Narrow Bold", "Haettenschweiler", sans-serif;
   --mono: ui-monospace, "SF Mono", Consolas, monospace;
-  --body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif
+  --body: "Inter Variable", sans-serif;
 }
 
 *,

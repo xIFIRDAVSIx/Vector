@@ -95,7 +95,7 @@ export default function Header() {
           onClick={() => setOpen(false)}
         >
           <img
-            src="/logo/logo.svg"
+            src="/logo/logo.png"
             alt="TSTU VECTOR"
             width={230}
             height={70}
