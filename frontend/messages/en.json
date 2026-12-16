@@ -104,7 +104,9 @@
     "roles": {
       "lead": "Team Lead",
       "engineer": "Engineer",
-      "programming": "Programming"
+      "programming": "Programming",
+      "smm": "Smm",
+      "mentor": "Mentor"
     }
   },
   "Contact": {

@@ -1,13 +1,21 @@
+@import "@fontsource-variable/oxanium";
+@import "@fontsource-variable/inter";
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@700&display=swap");
+
 :root {
   --orange: #ff5a08;
   --gold: #ffb21b;
   --red: #a51e08;
+
   --dark: #100804;
   --white: #fffaf0;
+
   --panel: rgba(255, 250, 240, .04);
   --line: rgba(255, 178, 27, .22);
+
   --grad: linear-gradient(120deg, var(--gold), var(--orange) 55%, var(--red));
-  --display: Impact, "Arial Narrow Bold", "Haettenschweiler", sans-serif;
+
+  --display: "Oxanium Variable", "Oswald", Impact, sans-serif;
   --mono: ui-monospace, "SF Mono", Consolas, monospace;
   --body: "Inter Variable", sans-serif;
 }
@@ -54,17 +62,17 @@ img {
 }
 
 .eyebrow {
-  font: 600 .75rem var(--mono);
+  font: 800 .75rem var(--mono);
   letter-spacing: .3em;
   text-transform: uppercase;
   color: var(--gold)
 }
 
 .h2 {
-  font: 400 clamp(2.6rem, 8vw, 6.5rem)/.92 var(--display);
+  font: 800 clamp(2.6rem, 8vw, 6rem)/.92 var(--display);
   text-transform: uppercase;
   letter-spacing: .01em;
-  margin: .4rem 0 2rem
+  margin: .9rem 0 2rem
 }
 
 .h2 em {
@@ -72,7 +80,8 @@ img {
   background: var(--grad);
   -webkit-background-clip: text;
   background-clip: text;
-  color: transparent
+  color: transparent;
+  padding-block: .15em; /* чтобы верх букв не срезался */
 }
 
 @media(prefers-reduced-motion:reduce) {

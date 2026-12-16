@@ -62,7 +62,7 @@ export default function Contact() {
           <ul className={s.info}>
             <li>
               <small>{t("email")}</small>
-              <a href="mailto:zarifboevfirdavs@gmail.com">zarifboevfirdavs@gmail.com</a>
+              <a href="mailto:zarifboevfirdavs@gmail.com">vector_robotics_tstu@gmail.com</a>
             </li>
 
             <li>

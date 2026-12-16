@@ -42,16 +42,24 @@
 }
 
 .card h3 {
-  font: 400 1.25rem var(--display);
-  letter-spacing: .05em;
-  text-transform: uppercase
+  font-family: var(--display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  line-height: 1.2;
+  text-transform: uppercase;
 }
 
 .card p {
-  font: 600 .7rem var(--mono);
+  font: 600 .7rem var(--display);
   letter-spacing: .2em;
   text-transform: uppercase;
   color: var(--orange)
+}
+
+.sec .brand:lang(ru) {
+  font-size: 1.2em;
+  line-height: 0;
 }
 
 @media(max-width:1000px) {

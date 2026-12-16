@@ -104,7 +104,9 @@
     "roles": {
       "lead": "Jamoa yetakchisi",
       "engineer": "Muhandis",
-      "programming": "Dasturlash"
+      "programming": "Dasturlash",
+      "smm": "Smm",
+      "mentor": "Mentor"
     }
   },
   "Contact": {
